@@ -1,0 +1,9 @@
+prefix: uploads/image
+recursive: true
+environments:
+  test:
+    bucket: demo-test-bucket
+    region: demo-region-1
+  prod:
+    bucket: demo-prod-bucket
+    region: demo-region-1

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-upload-workbench"
+version = "0.1.0"
+description = "Plan safe multi-environment asset uploads with UUID file normalization."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Agent Upload Workbench" }]
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[project.scripts]
+agent-upload-workbench = "agent_upload_workbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_upload_workbench*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
